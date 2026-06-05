@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand: #ff6200;
+  --color-brand-light: rgba(255, 98, 0, 0.08);
+  --color-brand-medium: rgba(255, 98, 0, 0.15);
+  --color-ink-dark: #121212;
+  --color-ink-secondary: rgba(0, 0, 0, 0.5);
+  --color-bg-light: #fafafa;
+  --color-bg-black: #0a0a0a;
+}
+
+@layer base {
+  body {
+    background-color: #fafafa;
+    color: #121212;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    font-weight: 500;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.12);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.24);
+}
+
+/* Animations & Visual FX */
+@keyframes voice-pulse {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+
+.voice-bar {
+  animation: voice-pulse 1.2s infinite ease-in-out;
+}
+
+.voice-bar:nth-child(2) { animation-delay: 0.15s; }
+.voice-bar:nth-child(3) { animation-delay: 0.3s; }
+.voice-bar:nth-child(4) { animation-delay: 0.45s; }
+.voice-bar:nth-child(5) { animation-delay: 0.2s; }
+.voice-bar:nth-child(6) { animation-delay: 0.6s; }
+.voice-bar:nth-child(7) { animation-delay: 0.35s; }
+.voice-bar:nth-child(8) { animation-delay: 0.1s; }
+
+/* Grids & Backdrops */
+.hero-dot-grid {
+  background-image: radial-gradient(rgba(0, 0, 0, 0.05) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+.dark-dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+/* Halftone/Circle Matrix Effect */
+.halftone-bg {
+  mask-image: linear-gradient(to top, transparent, black 15%, black 85%, transparent);
+  -webkit-mask-image: linear-gradient(to top, transparent, black 15%, black 85%, transparent);
+}
+

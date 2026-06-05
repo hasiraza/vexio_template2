@@ -1,0 +1,6 @@
+{
+  "name": "Orizn AI",
+  "description": "We design, deploy, and manage your custom AI agents — customer support, lead qualification, and process automation. A single point of contact who takes care of everything.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
